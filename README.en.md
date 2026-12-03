@@ -136,6 +136,7 @@
 | Code By AI | https://www.codebyai.net | One key for Claude Code / Codex / Gemini CLI |
 | lanbuff | https://lanbuff.app | Claude Code / Codex groups; invoices |
 | CloseAI | https://www.closeai-asia.com | Claude Code / CodeX support |
+| Brocoding | https://brocod.ing | OpenAI-compatible; one key for Claude / GPT / Gemini / DeepSeek / Grok; installs into Claude Code / Codex / T3 Code; pay-per-token, Alipay / WeChat / crypto |
 
 > CLI tools usually only need `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN`; see each provider's docs.
 
