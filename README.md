@@ -150,6 +150,7 @@
 | Code By AI | https://www.codebyai.net | 一个 Key 用于 Claude Code / Codex / Gemini CLI，按 token 计费 |
 | lanbuff | https://lanbuff.app | Claude Code / Codex 专属分组，可开票 |
 | CloseAI | https://www.closeai-asia.com | Claude Code / CodeX 支持，企业级 |
+| Brocoding | https://brocod.ing | OpenAI 兼容，一个 Key 调用 Claude / GPT / Gemini / DeepSeek / Grok；一键安装 Claude Code / Codex / T3 Code；按 token 计费，支持支付宝 / 微信 / 加密货币 |
 
 > 使用提示：Claude Code 等 CLI 工具通常只需设置 `ANTHROPIC_BASE_URL` 与 `ANTHROPIC_AUTH_TOKEN`，具体配置见各站文档。
 
