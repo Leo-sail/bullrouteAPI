@@ -61,6 +61,7 @@
 | Yunwu API | https://yunwu.ai | 500+ models; ~¥0.5 per $1 |
 | UIUIAPI | https://uiuiapi.com | 300+ models; enterprise concurrency; invoices |
 | CloseAI | https://www.closeai-asia.com | Enterprise-grade official routing |
+| ShopAIPro | https://shopaipro.tech/en/codex-ai | Hosted API for Codex CLI; prepaid credits and time-limited plans with a public setup guide |
 | TokenMix | https://tokenmix.ai | Alipay/WeChat/Stripe; OpenAI compatible |
 | B.AI | https://b.ai | Multi-model; USDT payments |
 | Laozhang AI | https://laozhang.ai | Popular Chinese Claude relay |
