@@ -67,6 +67,7 @@
 | 云雾API | https://yunwu.ai | 500+ 模型，充值汇率约 0.5 元/美元 |
 | UIUIAPI | https://uiuiapi.com | 300+ 模型，企业高并发，可开票 |
 | CloseAI | https://www.closeai-asia.com | 企业级，官转为主 |
+| ShopAIPro | https://shopaipro.tech/en/codex-ai | 为 Codex CLI 提供托管 API；支持预付 API 额度和限时套餐，附公开配置指南 |
 | TokenMix | https://tokenmix.ai | 支付宝 / 微信 / Stripe，OpenAI 兼容 |
 | B.AI | https://b.ai | 全系列模型，USDT 支付 |
 | 老板AI | https://laozhang.ai | 中文 Claude 中转，官方同价 |
