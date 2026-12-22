@@ -151,6 +151,7 @@
 | Portkey Gateway | https://github.com/Portkey-AI/gateway | Production AI gateway |
 | Higress | https://github.com/alibaba/higress | Cloud-native AI gateway |
 | Bifrost | https://github.com/maximhq/bifrost | High-performance LLM gateway |
+| ai-panel | https://github.com/ai-dashboad/ai-panel | MIT-licensed Go + React self-hosted AI API gateway |
 
 ---
 
