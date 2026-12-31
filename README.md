@@ -167,6 +167,7 @@
 | Portkey Gateway | https://github.com/Portkey-AI/gateway | 生产级 AI 网关，路由/缓存/可观测 |
 | Higress AI Gateway | https://github.com/alibaba/higress | 阿里开源，云原生 AI 网关 |
 | Bifrost | https://github.com/maximhq/bifrost | 高性能 LLM 网关 |
+| ai-panel | https://github.com/ai-dashboad/ai-panel | 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议，兼容 OpenAI 与 Anthropic |
 
 ---
 
