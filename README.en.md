@@ -124,6 +124,7 @@
 | Replicate | https://replicate.com | Model hosting |
 | Poe API | https://poe.com/api | Quora's multi-model API |
 | Perplexity API | https://docs.perplexity.ai | Search-augmented models |
+| Kunavo | https://kunavo.com | Independent OpenAI-compatible gateway; prepaid usage billing, per-key usage and cost CSV; operator-submitted |
 
 ---
 

@@ -136,6 +136,7 @@
 | Replicate | https://replicate.com | 模型托管与调用 |
 | Poe API | https://poe.com/api | Quora 旗下多模型 API |
 | Perplexity API | https://docs.perplexity.ai | 搜索增强模型 |
+| Kunavo | https://kunavo.com | 独立 OpenAI 兼容网关；预付余额按量计费、逐 key 用量与费用 CSV；运营者提交 |
 
 ---
 
