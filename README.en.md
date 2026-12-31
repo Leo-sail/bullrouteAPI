@@ -1,15 +1,15 @@
 # Awesome AI API Relay & Gateway (2026)
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
-![Last Updated](https://img.shields.io/badge/updated-2026--11-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/updated-2026--12-blue?style=flat-square)
 
 **[中文](README.md) | English**
 
 > A curated, continuously maintained index of AI API relay services, aggregators, official platforms, coding-CLI providers, and self-hosted gateways.
 >
-> **This is an information index, not a commercial recommendation.** Verify pricing, KYC, terms, and reliability before using any service.
+> **This is an information index, not a commercial recommendation or usage advice; listing order is not a ranking.** Entries come from public information and operator submissions and have not been independently tested. Verify pricing, KYC, terms, availability, and reliability yourself; test small before committing.
 
-**Last updated: 2026-11-17**
+**Last updated: 2026-12-31**
 
 ---
 
@@ -52,7 +52,7 @@
 |---|---|---|
 | PoloAPI | https://poloai.top | Claude Code / CodeX support; balanced |
 | Weelinking | https://www.weelinking.com | Multi-route redundancy; ~¥0.8 per $1 |
-| **BullRoute** | https://bullroute.com | OpenAI / Anthropic / Gemini compatible, 50+ models, pay-per-token, USDT auto top-up & Alipay; public [pricing](https://bullroute.com/pricing/) and [docs](https://bullroute.com/docs/) |
+| BullRoute | https://bullroute.com | 130 models from 18 providers; OpenAI / Anthropic / Gemini compatible; pay-per-token; ¥1 = $1; Alipay and USDT |
 | n1n.ai | https://n1n.ai | Low latency; beginner friendly |
 | Lingya API | https://api.lingyaai.cn | China direct line; invoices |
 | Quanzil | https://quanzil.com | Full-model support; China direct |
@@ -61,7 +61,6 @@
 | Yunwu API | https://yunwu.ai | 500+ models; ~¥0.5 per $1 |
 | UIUIAPI | https://uiuiapi.com | 300+ models; enterprise concurrency; invoices |
 | CloseAI | https://www.closeai-asia.com | Enterprise-grade official routing |
-| ShopAIPro | https://shopaipro.tech/en/codex-ai | Hosted API for Codex CLI; prepaid credits and time-limited plans with a public setup guide |
 | TokenMix | https://tokenmix.ai | Alipay/WeChat/Stripe; OpenAI compatible |
 | B.AI | https://b.ai | Multi-model; USDT payments |
 | Laozhang AI | https://laozhang.ai | Popular Chinese Claude relay |
@@ -74,6 +73,16 @@
 | Jiekou AI | https://jiekou.ai | Personal & enterprise |
 | NodAPI | https://nodapi.com | Multi-model; low latency |
 | OAIPro | https://api.oaipro.com | Official routing; near-official pricing |
+| GPTZZZ | https://gptzzz.ai/ | GPT / Claude / Grok / DeepSeek / GLM; OpenAI- and Anthropic-compatible; Alipay; from ¥10 |
+| Beiluo API | https://beiluoxi.xyz/ | GPT / Claude / Gemini / Grok / DeepSeek; OpenAI / Anthropic / Gemini protocols; group-based pricing |
+| YisamaAPI | https://api.yisama.asia/ | GPT / Claude / Gemini plus image and video models; OpenAI-compatible; Anthropic / Gemini available for some models; pay-per-token |
+| Keyzhi API | https://aitokey.top/ | Third-party AI API aggregator; DeepSeek / GPT / Claude and other models; pay-per-token |
+| Yituo AI | https://www.yituohub.si/ | OpenAI-compatible; GPT-6.2 Sol / GPT-6.3 Astra / Claude Opus 5.5 and more; Alipay / WeChat; from ¥29 |
+| MixAI | https://imixai.xyz/ | GPT / Claude / Gemini / GPT Image; OpenAI / Anthropic / Gemini protocols; per-model and per-group billing |
+| sendapi | https://sendapi.top/ | OpenAI GPT-series relay; USDT top-ups; public model catalogue and group rates |
+| Vooqi API | https://vooqi.xyz/ | Hosted multi-model relay; OpenAI-compatible, Anthropic Messages and Gemini protocols; pay-per-token |
+| I Code Easy (ICE) | https://icodeeasy.ai/ | 116 models across text, image, video, audio and 3D; OpenAI / Anthropic / Gemini and other protocols; RMB pay-as-you-go from ¥9.90 |
+| TENX API | https://10api.xyz/ | GPT-6 family, Claude and DeepSeek; OpenAI-compatible; Alipay; from ¥1 |
 
 ---
 
@@ -126,6 +135,7 @@
 | Poe API | https://poe.com/api | Quora's multi-model API |
 | Perplexity API | https://docs.perplexity.ai | Search-augmented models |
 | Kunavo | https://kunavo.com | Independent OpenAI-compatible gateway; prepaid usage billing, per-key usage and cost CSV; operator-submitted |
+| Modelry | https://tokenaimodels.com/ | DeepSeek models; OpenAI-compatible; prepaid from $5; card payments via Creem |
 
 ---
 
@@ -139,6 +149,9 @@
 | lanbuff | https://lanbuff.app | Claude Code / Codex groups; invoices |
 | CloseAI | https://www.closeai-asia.com | Claude Code / CodeX support |
 | Brocoding | https://brocod.ing | OpenAI-compatible; one key for Claude / GPT / Gemini / DeepSeek / Grok; installs into Claude Code / Codex / T3 Code; pay-per-token, Alipay / WeChat / crypto |
+| ShopAIPro | https://shopaipro.tech/en/codex-ai | Hosted API for Codex CLI; prepaid API credits and duration-based plans; public setup guide |
+| iAgent | https://ai.iagent.dev | Codex and Claude Code access; OpenAI Responses and Anthropic Messages; usage-based billing |
+| Teapot Router | https://teapotrouter.com | GPT / Claude coding gateway; OpenAI / Anthropic compatible; pay-per-token; from $3; balance refundable per policy |
 
 > CLI tools usually only need `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN`; see each provider's docs.
 
@@ -207,7 +220,7 @@ Most relays are OpenAI-compatible; some also expose Anthropic/Gemini native prot
 Choose providers with automatic crediting and clear rules; verify credited amounts and network fees.
 
 **Does this repo charge for listings?**
-No. Listings are for information only and are not endorsements.
+No. Listings are compiled from public information and operator submissions, have not been independently tested, and are not endorsements.
 
 ---
 
@@ -224,3 +237,4 @@ Rules: links must work; descriptions must be factual; affiliate-only spam is rej
 ## Changelog
 
 - **2026-11-17** — Repository created; initial categories and safety guide.
+- **2026-12-31** — Added 12 submitted sites and 5 PR entries; refreshed BullRoute details and the general disclaimer.

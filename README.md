@@ -3,15 +3,15 @@
 ![GitHub stars](https://img.shields.io/github/stars/Leo-sail/bullrouteAPI?style=flat-square)
 ![GitHub forks](https://img.shields.io/github/forks/Leo-sail/bullrouteAPI?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
-![Last Updated](https://img.shields.io/badge/updated-2026--11-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/updated-2026--12-blue?style=flat-square)
 
 **中文 | [English](README.en.md)**
 
 > 一份持续维护的 AI API 中转站 / 聚合网关 / 官方平台索引，覆盖国际模型综合站、国内开源模型平台、国际官方与聚合平台、Claude Code / Cursor 专用站，以及开源自建方案。
 >
-> **本文档仅做信息整理，不构成商业推荐。** 使用任何平台前请自行核实资质、价格与条款；建议小额测试后再投入生产。
+> **本文档仅做信息整理，不构成商业推荐或使用建议，收录顺序不代表排名。** 条目来自公开资料与运营方投稿，未经过独立实测；请自行核实资质、价格、条款与可用性，建议小额测试后再投入生产。
 
-**最后更新：2026-11-17**
+**最后更新：2026-12-31**
 
 ---
 
@@ -58,7 +58,7 @@
 |---|---|---|
 | PoloAPI | https://poloai.top | 支持 Claude Code / CodeX，均衡型 |
 | Weelinking | https://www.weelinking.com | 多线路冗余，充值汇率约 0.8 元/美元 |
-| BullRoute | https://bullroute.com | OpenAI / Anthropic / Gemini 系列模型，按量计费，支持 USDT 与支付宝 |
+| BullRoute | https://bullroute.com | 130 个模型 / 18 家厂商，兼容 OpenAI / Anthropic / Gemini，按量计费，1¥=1$，支持支付宝与 USDT |
 | n1n.ai | https://n1n.ai | 低延迟，新手友好 |
 | 灵芽API | https://api.lingyaai.cn | 国内专线，可开票 |
 | Quanzil | https://quanzil.com | 国内直连，全模型支持 |
@@ -67,7 +67,6 @@
 | 云雾API | https://yunwu.ai | 500+ 模型，充值汇率约 0.5 元/美元 |
 | UIUIAPI | https://uiuiapi.com | 300+ 模型，企业高并发，可开票 |
 | CloseAI | https://www.closeai-asia.com | 企业级，官转为主 |
-| ShopAIPro | https://shopaipro.tech/en/codex-ai | 为 Codex CLI 提供托管 API；支持预付 API 额度和限时套餐，附公开配置指南 |
 | TokenMix | https://tokenmix.ai | 支付宝 / 微信 / Stripe，OpenAI 兼容 |
 | B.AI | https://b.ai | 全系列模型，USDT 支付 |
 | 老板AI | https://laozhang.ai | 中文 Claude 中转，官方同价 |
@@ -80,6 +79,16 @@
 | 接口AI | https://jiekou.ai | 个人 / 企业通用 |
 | NodAPI | https://nodapi.com | 多模型聚合，低延迟高并发 |
 | OAIPro | https://api.oaipro.com | 官转，价格接近官方 |
+| GPTZZZ | https://gptzzz.ai/ | GPT / Claude / Grok / DeepSeek / GLM；OpenAI、Anthropic 兼容，支付宝，¥10 起充 |
+| 北洛API | https://beiluoxi.xyz/ | GPT / Claude / Gemini / Grok / DeepSeek 等；OpenAI / Anthropic / Gemini 多协议，按分组计价 |
+| YisamaAPI | https://api.yisama.asia/ | GPT / Claude / Gemini 及图像、视频模型；OpenAI 兼容，部分模型支持 Anthropic / Gemini，按量计费 |
+| Key智API | https://aitokey.top/ | DeepSeek / GPT / Claude 等 AI API 聚合中转，按量计费 |
+| 易拓 AI | https://www.yituohub.si/ | OpenAI 兼容；GPT-6.2 Sol / GPT-6.3 Astra / Claude Opus 5.5 等；支付宝 / 微信，¥29 起充 |
+| MixAI | https://imixai.xyz/ | GPT / Claude / Gemini / GPT Image；OpenAI / Anthropic / Gemini 多协议，按模型和分组计费 |
+| sendapi | https://sendapi.top/ | OpenAI GPT 系列中转；USDT 充值；公开模型广场与分组倍率 |
+| 伍六七API（Vooqi API） | https://vooqi.xyz/ | OpenAI 兼容、Anthropic Messages、Gemini 协议的托管式多模型中转，按量计费 |
+| I Code Easy（ICE） | https://icodeeasy.ai/ | 116 个模型，覆盖文本、图像、视频、音频、3D；OpenAI / Anthropic / Gemini 等多协议，人民币按量计费，¥9.90 起充 |
+| TENX API | https://10api.xyz/ | GPT-6 系列、Claude、DeepSeek；OpenAI 兼容，支付宝，¥1 起充 |
 
 > 说明：以上部分信息整理自公开资料与社区反馈，价格与可用性可能随时变化，请以各站实际页面为准。
 
@@ -138,6 +147,7 @@
 | Poe API | https://poe.com/api | Quora 旗下多模型 API |
 | Perplexity API | https://docs.perplexity.ai | 搜索增强模型 |
 | Kunavo | https://kunavo.com | 独立 OpenAI 兼容网关；预付余额按量计费、逐 key 用量与费用 CSV；运营者提交 |
+| Modelry | https://tokenaimodels.com/ | DeepSeek 系列；OpenAI 兼容，$5 起充，银行卡（Creem 代收） |
 
 ---
 
@@ -153,7 +163,9 @@
 | lanbuff | https://lanbuff.app | Claude Code / Codex 专属分组，可开票 |
 | CloseAI | https://www.closeai-asia.com | Claude Code / CodeX 支持，企业级 |
 | Brocoding | https://brocod.ing | OpenAI 兼容，一个 Key 调用 Claude / GPT / Gemini / DeepSeek / Grok；一键安装 Claude Code / Codex / T3 Code；按 token 计费，支持支付宝 / 微信 / 加密货币 |
-| iAgent | https://ai.iagent.dev/ | Codex 与 Claude Code 接入，支持 OpenAI Responses 和 Anthropic Messages，按用量计费 |
+| ShopAIPro | https://shopaipro.tech/en/codex-ai | 为 Codex CLI 提供托管 API；支持预付 API 额度和时长套餐，附公开配置指南 |
+| iAgent | https://ai.iagent.dev | Codex 与 Claude Code 接入，支持 OpenAI Responses 和 Anthropic Messages，按用量计费 |
+| Teapot Router | https://teapotrouter.com | GPT / Claude 编程向网关；OpenAI / Anthropic 兼容，按量计费，$3 起充，余额可按政策退款 |
 
 > 使用提示：Claude Code 等 CLI 工具通常只需设置 `ANTHROPIC_BASE_URL` 与 `ANTHROPIC_AUTH_TOKEN`，具体配置见各站文档。
 
@@ -227,7 +239,7 @@ A：看运营时长、是否有公司主体、能否开票、客服响应、公�
 A：选择支持自动到账且有明确到账规则的平台，付款后核对到账金额；注意链上手续费与到账网络。
 
 **Q：这个仓库收录收费吗？**
-A：不收费。收录仅基于公开信息整理，不代表推荐；如需补充或更正请提交 PR / Issue。
+A：不收费。收录基于公开资料与运营方投稿，未做独立实测，不代表推荐；如需补充或更正请提交 PR / Issue。
 
 ---
 
@@ -252,3 +264,4 @@ A：不收费。收录仅基于公开信息整理，不代表推荐；如需补�
 ## 更新日志
 
 - **2026-11-17** — 仓库创建；整理综合中转站、国内平台、国际官方/聚合、CLI 专用站、自建方案与避坑指南。
+- **2026-12-31** — 批量收录 12 个投稿站点和 5 个 PR 条目；更新 BullRoute 信息与通用免责声明。
