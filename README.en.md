@@ -83,6 +83,7 @@
 | Vooqi API | https://vooqi.xyz/ | Hosted multi-model relay; OpenAI-compatible, Anthropic Messages and Gemini protocols; pay-per-token |
 | I Code Easy (ICE) | https://icodeeasy.ai/ | 116 models across text, image, video, audio and 3D; OpenAI / Anthropic / Gemini and other protocols; RMB pay-as-you-go from ¥9.90 |
 | TENX API | https://10api.xyz/ | GPT-6 family, Claude and DeepSeek; OpenAI-compatible; Alipay; from ¥1 |
+| LinkAGI | https://api.linktoagi.com/ | GPT, Claude and Gemini; [usage rates by model and group](https://api.linktoagi.com/pricing) in CNY; ¥5 minimum top-up; unavailable to users in mainland China; operator-submitted |
 
 ---
 
