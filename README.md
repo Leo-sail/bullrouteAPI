@@ -89,6 +89,7 @@
 | 伍六七API（Vooqi API） | https://vooqi.xyz/ | OpenAI 兼容、Anthropic Messages、Gemini 协议的托管式多模型中转，按量计费 |
 | I Code Easy（ICE） | https://icodeeasy.ai/ | 116 个模型，覆盖文本、图像、视频、音频、3D；OpenAI / Anthropic / Gemini 等多协议，人民币按量计费，¥9.90 起充 |
 | TENX API | https://10api.xyz/ | GPT-6 系列、Claude、DeepSeek；OpenAI 兼容，支付宝，¥1 起充 |
+| LinkAGI | https://api.linktoagi.com/ | GPT、Claude、Gemini；按[模型和分组](https://api.linktoagi.com/pricing)以人民币计费，¥5 起充；不对中国大陆用户开放；运营方提交 |
 
 > 说明：以上部分信息整理自公开资料与社区反馈，价格与可用性可能随时变化，请以各站实际页面为准。
 
