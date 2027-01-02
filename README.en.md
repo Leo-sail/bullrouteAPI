@@ -146,6 +146,7 @@
 | Service | Link | Notes |
 |---|---|---|
 | packyapi | https://www.packyapi.com | Claude Code / Gemini CLI |
+| BullRoute | https://bullroute.com | Works with Claude Code / Codex CLI / Cursor; 130 models; OpenAI / Anthropic / Gemini compatible; pay-per-token; ¥1 = $1; Alipay and USDT |
 | OfoxAI | https://ofox.ai | Native Anthropic protocol |
 | Code By AI | https://www.codebyai.net | One key for Claude Code / Codex / Gemini CLI |
 | lanbuff | https://lanbuff.app | Claude Code / Codex groups; invoices |
@@ -154,7 +155,6 @@
 | ShopAIPro | https://shopaipro.tech/en/codex-ai | Hosted API for Codex CLI; prepaid API credits and duration-based plans; public setup guide |
 | iAgent | https://ai.iagent.dev | Codex and Claude Code access; OpenAI Responses and Anthropic Messages; usage-based billing |
 | Teapot Router | https://teapotrouter.com | GPT / Claude coding gateway; OpenAI / Anthropic compatible; pay-per-token; from $3; balance refundable per policy |
-| BullRoute | https://bullroute.com | Works with Claude Code / Codex CLI / Cursor; 130 models; OpenAI / Anthropic / Gemini compatible; pay-per-token; ¥1 = $1; Alipay and USDT |
 
 > CLI tools usually only need `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN`; see each provider's docs.
 

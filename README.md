@@ -160,6 +160,7 @@
 | 站点 | 链接 | 说明 |
 |---|---|---|
 | packyapi | https://www.packyapi.com | 支持 Claude Code / Gemini CLI |
+| BullRoute | https://bullroute.com | 支持 Claude Code / Codex CLI / Cursor 等工具；130 个模型，OpenAI / Anthropic / Gemini 兼容，按量计费，1¥=1$，支付宝 / USDT |
 | OfoxAI | https://ofox.ai | 原生 Anthropic 格式，CLI 集成 |
 | Code By AI | https://www.codebyai.net | 一个 Key 用于 Claude Code / Codex / Gemini CLI，按 token 计费 |
 | lanbuff | https://lanbuff.app | Claude Code / Codex 专属分组，可开票 |
@@ -168,7 +169,6 @@
 | ShopAIPro | https://shopaipro.tech/en/codex-ai | 为 Codex CLI 提供托管 API；支持预付 API 额度和时长套餐，附公开配置指南 |
 | iAgent | https://ai.iagent.dev | Codex 与 Claude Code 接入，支持 OpenAI Responses 和 Anthropic Messages，按用量计费 |
 | Teapot Router | https://teapotrouter.com | GPT / Claude 编程向网关；OpenAI / Anthropic 兼容，按量计费，$3 起充，余额可按政策退款 |
-| BullRoute | https://bullroute.com | 支持 Claude Code / Codex CLI / Cursor 等工具；130 个模型，OpenAI / Anthropic / Gemini 兼容，按量计费，1¥=1$，支付宝 / USDT |
 
 > 使用提示：Claude Code 等 CLI 工具通常只需设置 `ANTHROPIC_BASE_URL` 与 `ANTHROPIC_AUTH_TOKEN`，具体配置见各站文档。
 
