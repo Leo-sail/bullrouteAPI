@@ -3,7 +3,7 @@
 ![GitHub stars](https://img.shields.io/github/stars/Leo-sail/bullrouteAPI?style=flat-square)
 ![GitHub forks](https://img.shields.io/github/forks/Leo-sail/bullrouteAPI?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
-![Last Updated](https://img.shields.io/badge/updated-2026--12-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/updated-2027--01-blue?style=flat-square)
 
 **中文 | [English](README.en.md)**
 
@@ -11,7 +11,7 @@
 >
 > **本文档仅做信息整理，不构成商业推荐或使用建议，收录顺序不代表排名。** 条目来自公开资料与运营方投稿，未经过独立实测；请自行核实资质、价格、条款与可用性，建议小额测试后再投入生产。
 
-**最后更新：2026-12-31**
+**最后更新：2027-01-02**
 
 ---
 
@@ -90,6 +90,7 @@
 | I Code Easy（ICE） | https://icodeeasy.ai/ | 116 个模型，覆盖文本、图像、视频、音频、3D；OpenAI / Anthropic / Gemini 等多协议，人民币按量计费，¥9.90 起充 |
 | TENX API | https://10api.xyz/ | GPT-6 系列、Claude、DeepSeek；OpenAI 兼容，支付宝，¥1 起充 |
 | LinkAGI | https://api.linktoagi.com/ | GPT、Claude、Gemini；按[模型和分组](https://api.linktoagi.com/pricing)以人民币计费，¥5 起充；不对中国大陆用户开放；运营方提交 |
+| DODO Code | https://dodocode.top/ | DeepSeek / GLM / Kimi / Qwen 等国内模型；提供 OpenAI / Anthropic 请求示例；公开价目仅显示企业专用组（普通账号可用性待核），按 token 计费 |
 
 > 说明：以上部分信息整理自公开资料与社区反馈，价格与可用性可能随时变化，请以各站实际页面为准。
 
@@ -167,6 +168,7 @@
 | ShopAIPro | https://shopaipro.tech/en/codex-ai | 为 Codex CLI 提供托管 API；支持预付 API 额度和时长套餐，附公开配置指南 |
 | iAgent | https://ai.iagent.dev | Codex 与 Claude Code 接入，支持 OpenAI Responses 和 Anthropic Messages，按用量计费 |
 | Teapot Router | https://teapotrouter.com | GPT / Claude 编程向网关；OpenAI / Anthropic 兼容，按量计费，$3 起充，余额可按政策退款 |
+| BullRoute | https://bullroute.com | 支持 Claude Code / Codex CLI / Cursor 等工具；130 个模型，OpenAI / Anthropic / Gemini 兼容，按量计费，1¥=1$，支付宝 / USDT |
 
 > 使用提示：Claude Code 等 CLI 工具通常只需设置 `ANTHROPIC_BASE_URL` 与 `ANTHROPIC_AUTH_TOKEN`，具体配置见各站文档。
 
@@ -266,3 +268,4 @@ A：不收费。收录基于公开资料与运营方投稿，未做独立实测�
 
 - **2026-11-17** — 仓库创建；整理综合中转站、国内平台、国际官方/聚合、CLI 专用站、自建方案与避坑指南。
 - **2026-12-31** — 批量收录 12 个投稿站点和 5 个 PR 条目；更新 BullRoute 信息与通用免责声明。
+- **2027-01-02** — 收录 LinkAGI、DODO Code；将 BullRoute 同步列入 CLI 专用站。

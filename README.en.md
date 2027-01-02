@@ -1,7 +1,7 @@
 # Awesome AI API Relay & Gateway (2026)
 
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
-![Last Updated](https://img.shields.io/badge/updated-2026--12-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/updated-2027--01-blue?style=flat-square)
 
 **[中文](README.md) | English**
 
@@ -9,7 +9,7 @@
 >
 > **This is an information index, not a commercial recommendation or usage advice; listing order is not a ranking.** Entries come from public information and operator submissions and have not been independently tested. Verify pricing, KYC, terms, availability, and reliability yourself; test small before committing.
 
-**Last updated: 2026-12-31**
+**Last updated: 2027-01-02**
 
 ---
 
@@ -84,6 +84,7 @@
 | I Code Easy (ICE) | https://icodeeasy.ai/ | 116 models across text, image, video, audio and 3D; OpenAI / Anthropic / Gemini and other protocols; RMB pay-as-you-go from ¥9.90 |
 | TENX API | https://10api.xyz/ | GPT-6 family, Claude and DeepSeek; OpenAI-compatible; Alipay; from ¥1 |
 | LinkAGI | https://api.linktoagi.com/ | GPT, Claude and Gemini; [usage rates by model and group](https://api.linktoagi.com/pricing) in CNY; ¥5 minimum top-up; unavailable to users in mainland China; operator-submitted |
+| DODO Code | https://dodocode.top/ | DeepSeek / GLM / Kimi / Qwen and other Chinese models; OpenAI / Anthropic request examples; public pricing shows an enterprise-only group (regular-account access unverified); token-based billing |
 
 ---
 
@@ -153,6 +154,7 @@
 | ShopAIPro | https://shopaipro.tech/en/codex-ai | Hosted API for Codex CLI; prepaid API credits and duration-based plans; public setup guide |
 | iAgent | https://ai.iagent.dev | Codex and Claude Code access; OpenAI Responses and Anthropic Messages; usage-based billing |
 | Teapot Router | https://teapotrouter.com | GPT / Claude coding gateway; OpenAI / Anthropic compatible; pay-per-token; from $3; balance refundable per policy |
+| BullRoute | https://bullroute.com | Works with Claude Code / Codex CLI / Cursor; 130 models; OpenAI / Anthropic / Gemini compatible; pay-per-token; ¥1 = $1; Alipay and USDT |
 
 > CLI tools usually only need `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN`; see each provider's docs.
 
@@ -239,3 +241,4 @@ Rules: links must work; descriptions must be factual; affiliate-only spam is rej
 
 - **2026-11-17** — Repository created; initial categories and safety guide.
 - **2026-12-31** — Added 12 submitted sites and 5 PR entries; refreshed BullRoute details and the general disclaimer.
+- **2027-01-02** — Added LinkAGI and DODO Code; cross-listed BullRoute under CLI providers.
